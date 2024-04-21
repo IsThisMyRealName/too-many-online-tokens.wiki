@@ -1,6 +1,6 @@
 1. **Finding the Macro:**
 
-   After downloading and installing the module, locate the Too-Many-Tokens-Online-Macros compendium pack under "Compendium Packs". If you can't find it, try re-downloading the module or restarting Foundry Virtual Tabletop.
+   After downloading and installing the module, locate the Too-Many-Tokens-Online-Macros compendium pack under "Compendium Packs". If you can't find it, try re-downloading the module or restarting Foundry.
 
    ![Too-Many-Tokens-Online-Macros Compendium Pack](https://github.com/IsThisMyRealName/too-many-online-tokens/assets/18038861/5da94ea3-5b99-4b33-857a-843f8a7c08da)
 
